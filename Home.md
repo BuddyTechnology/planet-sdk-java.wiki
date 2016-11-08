@@ -18,14 +18,14 @@ Welcome to the planet-sdk-java wiki!
 
         `policy.setDisableP2P(true);`
 
-        `policy.setMembers(new String[]{"token1","token2"});//限定该房间只能某两个用户进行通话`
+        `policy.setMembers(new String[]{"token1","token2"});//限定用户进行通话`
 
 	`policy.setDisableP2P(true);//是否禁用P2P通话`
 
 	`policy.setQuality(Planets.RTC.Quality.HIGH); //通话画质`
 
-        `String roomId = PlanetSDK.createRoom(policy);//roomId下发到客户端进行通话`
+        `String roomId = PlanetSDK.createRoom(policy);//roomId需下发到客户端`
 
 3.向某些用户发送系统消息（非Apns推送，走的是facechat的长连接消息）
 
-        `PlanetSDK.sendIM("f80b472e-22d3-4679-b720-697a9aa85b3a","hello");`
+        `PlanetSDK.sendIM("$!{token}","$!{message}");`
