@@ -20,9 +20,9 @@ Welcome to the planet-sdk-java wiki!
 
         `policy.setMembers(new String[]{"token1","token2"});//限定用户进行通话`
 
-	`policy.setDisableP2P(true);//是否禁用P2P通话`
+        `policy.setDisableP2P(true);//是否禁用P2P通话`
 
-	`policy.setQuality(Planets.RTC.Quality.HIGH); //通话画质`
+        `policy.setQuality(Planets.RTC.Quality.HIGH); //通话画质`
 
         `String roomId = PlanetSDK.createRoom(policy);//roomId需下发到客户端`
 
